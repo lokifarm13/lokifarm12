@@ -101,7 +101,7 @@ docker run -d --name nginx-my -p 81:80 nginx
 ```shell
 docker stop nginx-my
 docker rm nginx-my
-docker rmi 82f841547920
+docker rmi 6a3df739b631
 ```
 
 ![Удаление образа](img/rm_image.png)
