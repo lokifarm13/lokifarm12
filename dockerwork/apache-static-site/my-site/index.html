@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>АвтоДок — автосервис</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            color: #1d2433;
+            background: #f4f6fa;
+            line-height: 1.5;
+        }
+        header {
+            background: #12192b;
+            color: #fff;
+            padding: 16px 48px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo { font-size: 22px; font-weight: 700; }
+        .logo span { color: #ff8a00; }
+        nav a { color: #c8d0e0; text-decoration: none; margin-left: 28px; }
+        nav a:hover { color: #ff8a00; }
+        .hero {
+            background: linear-gradient(120deg, #12192b 0%, #23345c 100%);
+            color: #fff;
+            padding: 70px 48px 80px;
+        }
+        .hero h1 { font-size: 44px; max-width: 640px; line-height: 1.2; }
+        .hero p { margin-top: 16px; max-width: 560px; font-size: 18px; color: #c8d0e0; }
+        .btn {
+            display: inline-block;
+            margin-top: 28px;
+            padding: 13px 30px;
+            background: #ff8a00;
+            color: #fff;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .services {
+            padding: 56px 48px;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            padding: 24px;
+            box-shadow: 0 4px 14px rgba(18, 25, 43, 0.08);
+        }
+        .card .icon { font-size: 30px; }
+        .card h3 { margin: 10px 0 6px; font-size: 18px; }
+        .card p { color: #5a6478; font-size: 15px; }
+        .card .price { margin-top: 12px; color: #ff8a00; font-weight: 700; }
+        footer {
+            text-align: center;
+            padding: 22px;
+            color: #7a8396;
+            font-size: 14px;
+        }
+        @media (max-width: 800px) {
+            .services { grid-template-columns: 1fr 1fr; }
+            header, .hero, .services { padding-left: 20px; padding-right: 20px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Авто<span>Док</span></div>
+        <nav>
+            <a href="#services">Услуги</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Ремонт и обслуживание автомобиля за один день</h1>
+        <p>Диагностика, замена масла, шиномонтаж и ремонт ходовой. Работаем без выходных, на все работы даём гарантию.</p>
+        <a class="btn" href="#contacts">Записаться на сервис</a>
+    </section>
+
+    <section class="services" id="services">
+        <div class="card">
+            <div class="icon">🔧</div>
+            <h3>Диагностика</h3>
+            <p>Компьютерная проверка всех систем автомобиля.</p>
+            <div class="price">от 1 500 ₽</div>
+        </div>
+        <div class="card">
+            <div class="icon">🛢️</div>
+            <h3>Замена масла</h3>
+            <p>Масло и фильтр подберём под ваш двигатель.</p>
+            <div class="price">от 900 ₽</div>
+        </div>
+        <div class="card">
+            <div class="icon">🛞</div>
+            <h3>Шиномонтаж</h3>
+            <p>Сезонная смена шин и балансировка колёс.</p>
+            <div class="price">от 2 000 ₽</div>
+        </div>
+        <div class="card">
+            <div class="icon">🚗</div>
+            <h3>Ремонт ходовой</h3>
+            <p>Подвеска, тормоза, рулевое управление.</p>
+            <div class="price">от 3 000 ₽</div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        Сайт работает на Apache в Docker-контейнере · Выполнил: Михаил
+    </footer>
+</body>
+</html>
