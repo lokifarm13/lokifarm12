@@ -10,3 +10,4 @@
 - [Работа Metasploitable2 в Docker](/dockerwork/metasploitable2/README.md)
 - [Работа PostgreSQL в Docker](/dockerwork/postgresql/README.md)
 - [Работа Redis в Docker](/dockerwork/redis/README.md)
+- [Работа Ubuntu в Docker](/dockerwork/ubuntu/README.md)
