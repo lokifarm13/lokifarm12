@@ -1,0 +1,6 @@
+- [Мой демонстрационный сайт](https://lokifarm13.github.io/my_site/)
+- [Репозиторий сайта](https://github.com/lokifarm13/my_site.git)
+- [Репозиторий работы сайта автосервиса](https://github.com/lokifarm13/static-site_work)
+- [Работа сайт автосервиса](https://lokifarm13.github.io/static-site_work/)
+- [Командная работа сайта репозиторий](https://github.com/lokifarm13/groupproject)
+- [Командная работа сайта аптеки](https://lokifarm13.github.io/groupproject/)
