@@ -1,0 +1,33 @@
+name: college-pg-pgadmin
+services:
+  db:
+    build: .
+    environment:
+      POSTGRES_DB: college
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD}"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "college"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+  ui:
+    image: dpage/pgadmin4:9
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGADMIN_DEFAULT_EMAIL: student@example.org
+      PGADMIN_DEFAULT_PASSWORD: "${UI_PASSWORD:?Set UI_PASSWORD}"
+      PGADMIN_DISABLE_POSTFIX: "1"
+    ports:
+      - "127.0.0.1:18082:80"
+    volumes:
+      - workspace:/var/lib/pgadmin
+
+volumes:
+  pgdata:
+  workspace:

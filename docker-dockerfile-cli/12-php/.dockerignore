@@ -1,0 +1,6 @@
+.git/
+README.md
+screenshots/
+bin/
+obj/
+target/

@@ -1,0 +1,35 @@
+name: college-pg-cloudbeaver
+services:
+  db:
+    build: .
+    environment:
+      POSTGRES_DB: college
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: "${DB_PASSWORD:?Set DB_PASSWORD}"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "college"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+      start_period: 10s
+  ui:
+    image: dbeaver/cloudbeaver:latest
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED: "false"
+      CLOUDBEAVER_APP_SUPPORTS_CUSTOM_CONNECTIONS: "true"
+      CB_SERVER_NAME: College inventory
+      CB_ADMIN_NAME: student
+      CB_ADMIN_PASSWORD: "${UI_PASSWORD:?Set UI_PASSWORD}"
+    ports:
+      - "127.0.0.1:18083:8978"
+    volumes:
+      - workspace:/opt/cloudbeaver/workspace
+
+volumes:
+  pgdata:
+  workspace:

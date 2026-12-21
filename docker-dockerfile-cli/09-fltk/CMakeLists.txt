@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.16)
+project(fltk_demo LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(FLTK_SKIP_OPENGL TRUE)
+set(FLTK_SKIP_FORMS TRUE)
+set(FLTK_SKIP_IMAGES TRUE)
+set(FLTK_SKIP_FLUID TRUE)
+find_package(FLTK REQUIRED)
+
+add_executable(fltk_demo main.cpp)
+target_include_directories(fltk_demo PRIVATE ${FLTK_INCLUDE_DIR})
+target_link_libraries(fltk_demo PRIVATE ${FLTK_LIBRARIES})
