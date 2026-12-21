@@ -31,3 +31,7 @@ exit
 
 ![Вывод живого запуска в терминале](result.png)
 <!-- dockerfile-verification:end -->
+
+### Запуск из Ubuntu WSL 2
+
+![Команды и результат во вкладке Ubuntu](wsl-launch.png)
