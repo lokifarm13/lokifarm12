@@ -28,3 +28,7 @@ docker exec lokifarm-lab13 id -u
 
 ![Локальная страница Docker в обычном окне Edge с адресной строкой](result.png)
 <!-- dockerfile-verification:end -->
+
+### Запуск из Ubuntu WSL 2
+
+![Команда запуска и результат проверки в Ubuntu WSL 2](wsl-launch.png)

@@ -35,3 +35,7 @@ docker rm "$container"
 
 ![Окно приложения из Docker на рабочем столе Windows (WSLg)](result.png)
 <!-- dockerfile-verification:end -->
+
+### Запуск из Ubuntu WSL 2
+
+![Команда запуска и результат проверки в Ubuntu WSL 2](wsl-launch.png)

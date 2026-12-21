@@ -49,3 +49,7 @@ PostgreSQL выполнил контрольный SQL в psql; результа
 
 ![Результат SQL-запроса в Adminer, окно Edge с адресной строкой](result.png)
 <!-- dockerfile-verification:end -->
+
+### Запуск из Ubuntu WSL 2
+
+![Команда запуска и результат проверки в Ubuntu WSL 2](wsl-launch.png)
